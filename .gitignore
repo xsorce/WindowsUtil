@@ -1,0 +1,6 @@
+/Package/
+/artifacts/
+*.exe
+*.dll
+*.pdb
+*.log
